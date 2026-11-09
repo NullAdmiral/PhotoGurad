@@ -1,0 +1,12 @@
+PhotoGuard Original — start the local server
+
+Open a Terminal window in the “Ai based” folder and run:
+
+./OGphotoguard/run_original.command
+
+Then open this address in your browser:
+http://127.0.0.1:7862
+
+To run this at the same time as the customized version, start it in its own Terminal window. The customized server uses port 7861, so the two servers have separate ports.
+
+To stop this server, press Control+C in its Terminal window.
