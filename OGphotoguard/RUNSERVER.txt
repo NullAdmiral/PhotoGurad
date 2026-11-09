@@ -1,0 +1,10 @@
+PhotoGuard Original — start the local server
+
+Open Terminal and run this command from the “Ai based” folder:
+
+./OGphotoguard/run_original.command
+
+Then open this address in your browser:
+http://127.0.0.1:7862
+
+To stop the server, press Control+C in the Terminal window running it.

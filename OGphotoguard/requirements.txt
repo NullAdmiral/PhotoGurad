@@ -1,0 +1,16 @@
+# Python 3.11 dependencies for the original PhotoGuard demo on macOS.
+torch==2.2.2
+torchvision==0.17.2
+diffusers==0.10.2
+transformers==4.30.2
+huggingface-hub==0.25.2
+accelerate==0.19.0
+gradio==3.50.2
+fastapi==0.103.2
+starlette==0.27.0
+pydantic==2.6.4
+scipy
+requests
+tqdm
+Pillow
+setuptools<81
